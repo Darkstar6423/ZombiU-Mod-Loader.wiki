@@ -1,4 +1,4 @@
-# Installation
+### Installing the Mod Loader
 > 1. Locate the Zombi game folder.
 
 <p1> This will change depending on what drive you have your Steam library set to. 
