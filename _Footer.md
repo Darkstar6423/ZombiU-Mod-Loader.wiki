@@ -1,0 +1,1 @@
+* [How to install the mod loader](https://github.com/Darkstar6423/ZombiU-Mod-Loader/wiki/Installation)
