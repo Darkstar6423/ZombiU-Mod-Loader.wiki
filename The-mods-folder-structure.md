@@ -1,0 +1,1 @@
+Every mod that runs through the loader exists inside of its own folder within the mods folder that is located within the Zombi game directory. As such all assets that the mod relies on will be located inside of this folder as well.
