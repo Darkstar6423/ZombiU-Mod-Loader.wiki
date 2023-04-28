@@ -8,7 +8,7 @@ C:\program Files (x86)\steam\steamapps\common</p>
 
 > 2. Inside of the Zombi folder there should be a file named Zombi.EXE (or just Zombi if you don't have file extensions turned on). Rename it to ZOMBIORG.exe (You can rename it by selecting it and hitting F2 on your keyboard)
 > 3. Open the Zip file and extract its contents into the Zombi folder from step 1.
-> 4. You're done! You can now Lauch the loader by running Zombi on steam and start playing!
+> 4. You're done! You can now Launch the loader by running Zombi on steam and start playing!
 
 
 ### Installing Mods
