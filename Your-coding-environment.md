@@ -3,7 +3,7 @@
 <b> The ZLoader project must exist in your coding environment in order to compile your mod. </b>
 
 ## Updating your mod for the latest mod loader versions
-<p>Unfortunately, as more aspects of the mod loader change over time, some aspect of your mod will break. I try to ensure backwards compatibility but sometimes this is impossible. If your mod breaks as a result of a mod loader update, you will have to update your mod to the latest version and resolve the conflicts that are causing the incompatibility.</p>
+<p>Unfortunately, as more aspects of the mod loader change over time, some aspect of your mod will break. I try to ensure backwards compatibility but sometimes this is impossible. If your mod breaks as a result of a mod loader update, you will have to update your mod to the latest version and resolve the errors.</p>
 
 > 1. Start by downloading the code from this repository. Then replace the ZLoader project in your environment with the one from this repository. 
 > 2. Then inside of the template mod project, replace everything but the dllmain.cpp file.
