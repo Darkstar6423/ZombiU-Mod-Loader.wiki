@@ -7,6 +7,6 @@
 
 > 1. Start by downloading the code from this repository. Then replace the ZLoader project in your environment with the one from this repository. 
 > 2. Then inside of the template mod project, replace everything but the dllmain.cpp file.
-> 3. resolve any conflicts that arise such as changes in a function's parameters or call convention.
+> 3. resolve any error caused by the update such as changes in a function's parameters or call convention.
 
 
